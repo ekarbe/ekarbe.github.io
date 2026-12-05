@@ -1,9 +1,6 @@
-/* Shared engine: loads one background variant, feeds it pointer / touch / tilt input. */
+/* Engine: themes the page and feeds the background pointer / touch / tilt input. */
 (function () {
   'use strict';
-
-  var DEFAULT_VARIANT = 1;
-  var VARIANT_COUNT = 10;
 
   var FONTS = {
     sans: '-apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, "Helvetica Neue", Arial, sans-serif',
@@ -186,10 +183,4 @@
   }
 
   window.LP = { register: start, noise: noise };
-
-  var m = /[?&]v=(\d+)/.exec(location.search);
-  var v = m ? clamp(parseInt(m[1], 10), 1, VARIANT_COUNT) : DEFAULT_VARIANT;
-  var s = document.createElement('script');
-  s.src = 'variants/' + v + '.js';
-  document.body.appendChild(s);
 })();

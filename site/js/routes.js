@@ -1,4 +1,4 @@
-/* 6 · Routes — GPS traces drawing themselves heatmap-style; they chase the pointer, taps start a group run. */
+/* Routes — GPS traces drawing themselves heatmap-style; they chase the pointer, taps start a group run. */
 LP.register({
   name: 'Routes',
   theme: {
